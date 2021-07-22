@@ -138,6 +138,7 @@ We report in Table 4.1 the elapsed times it took to solve Problem 4 with the var
 | IDL	| 1689 |
 | R	| 2220 |
 | Matlab	| 1678 |
+
 Table 4.1: Elapsed time (in seconds) obtained by manipulating 7305 NetCDF files on a single processor. We were not able to produce the plot with Julia because we could not build the plotting tool.
 
 All the above runs were conducted on a node that has 28 cores. Basically, only one core was used. We want to take advantage of all the available cores by spreading the reading of the files and making sure that the data of interest are gathered in the proper order. We use the multi-processing capabilities of the various languages to slightly modify the scripts. For each month, the daily files are read in by different threads (cores).The results are shown in Table 4.2. We were able to fully complete the task with Python, R and Julia only. The Julia script is fragile and we could run with 8 threads. We obtained unexpected error messages Matlab and could not resolve the issues (we will continue to look into it). We did not try to do the task in IDL because we could not find a simple IDL multi-processing documentation that could help us.
@@ -151,6 +152,7 @@ All the above runs were conducted on a node that has 28 cores. Basically, only o
 | IDL	|  |
 | R	| 420 |
 | Matlab	|  |
+
 Table 4.2: Elapsed time (in seconds) obtained by manipulating 7305 NetCDF files using multiple threading.
 
 
