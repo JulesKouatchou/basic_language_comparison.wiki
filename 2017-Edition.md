@@ -18,10 +18,10 @@ All the experiments presented here were done on Intel Xeon Haswell processor nod
 
 | Language	| Version | Open Source? | 
 | ---  | ---  | ---  | 
-| Python	| 2.7.1 | 	Yes | 
-| Julia	| 0.6.0	| Yes | 
-| R	| 3.2.2	| Yes | 
-| IDL	| 8.5	| No | 
+| [Python]()	| 2.7.1 | 	Yes | 
+| [Julia]()	| 0.6.0	| Yes | 
+| [R]()	| 3.2.2	| Yes | 
+| [IDL]()	| 8.5	| No | 
 | Matlab	| R2016a	| No | 
 | GNU Compilers	| 6.1.0	| Yes | 
 | Intel Compilers	| 17.0.0.098	| No | 
